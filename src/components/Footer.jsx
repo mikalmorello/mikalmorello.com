@@ -3,7 +3,7 @@ import Fade from 'react-reveal/Fade';
 import { 
   Link
 } from 'react-router-dom';
-import { ReactComponent as Logo } from './logo.svg';
+import Logo from './logo.svg?react';
 
 class Footer extends React.Component {
   

@@ -4,7 +4,7 @@ import SvgMenu from './SvgMenu';
 import { 
   Link
 } from 'react-router-dom';
-import { ReactComponent as Logo } from './logo.svg';
+import Logo from './logo.svg?react';
 
 class Header extends React.Component {
   constructor(props) {
