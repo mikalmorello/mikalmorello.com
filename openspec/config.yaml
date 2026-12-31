@@ -1,0 +1,7 @@
+schema: spec-driven
+
+context: |
+  mikalmorello.com: the owner's portfolio site. React and Vite.
+  Deployed by hand to Firebase Hosting; moving to GitHub Pages.
+  Follow the shared standards in mikalmorello/standards.
+  Design, illustration and writing are made by people. Never change the owner's name or branding without approval.
