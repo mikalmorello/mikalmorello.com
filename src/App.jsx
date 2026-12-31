@@ -66,7 +66,7 @@ class App extends React.Component {
       //console.log(this.state.location.hash);
       //console.log(this.state.headerStyle);
     return (
-      <Router basename={process.env.PUBLIC_URL}> 
+      <Router>
           <ScrollIntoView>
           <Route 
             exact path="/" 
