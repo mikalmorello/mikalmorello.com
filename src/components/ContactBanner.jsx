@@ -16,17 +16,7 @@ class ContactBanner extends React.Component {
                 Located at the Arsenal in Watertown MA, just outside of Boston.  I’m always looking for new projects, so feel free to reach out.
               </div>
               <div className="banner__form-wrapper">
-                <form className="banner__form form form--vertical" action="https://formspree.io/mikalmorello+website@gmail.com" method="POST">
-                  <label className="form__label" htmlFor="contactName">Name</label>
-                  <input id="contactName" className="form__input" type="text"  name="name" placeholder="Your Name" required />
-                  <label className="form__label" htmlFor="contactEmail">Email</label>
-                  <input id="contactEmail" className="form__input" type="email" name="_replyto" placeholder="Your Email" required />
-                  <label className="form__label" htmlFor="contactSubject">Subject</label>
-                  <input id="contactSubject" className="form__input" type="text" name="subject" placeholder="Subject" required />
-                  <input type="hidden" name="_next" value="/contact-thanks" />
-                  <input type="hidden" name="_subject" value="Website contact" />
-                  <button id="contactSubmit" className="form__submit button" type="submit" value="Send">Submit</button>
-                </form>
+                <contact-form site="mikalmorello.com" form-id="mvkrylrq"></contact-form>
               </div>
             </div>
           </div>

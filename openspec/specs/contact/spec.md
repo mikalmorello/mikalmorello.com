@@ -7,7 +7,7 @@ Ways to reach the owner: the contact form, contact details and the map.
 ## Requirements
 
 ### Requirement: Contact form
-The contact page SHALL have a form that asks for a name, email, subject and message, and sends them through a form service.
+The contact page SHALL have a form that asks for a name, email and message, and sends them through Formspree. The inbox address SHALL NOT be in the code. The form is the shared `public/contact-form.js`, kept the same on every site.
 
 #### Scenario: Required field empty
 - **WHEN** a visitor sends the form with a required field empty
@@ -15,7 +15,7 @@ The contact page SHALL have a form that asks for a name, email, subject and mess
 
 #### Scenario: Sent
 - **WHEN** the message is accepted
-- **THEN** the thank-you page is where the visitor is sent
+- **THEN** the form clears and a thank-you shows under it
 
 ### Requirement: Contact details
 The contact page SHALL show the owner's location, contact details, work availability and a map.
