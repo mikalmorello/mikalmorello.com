@@ -1,7 +1,7 @@
 # Status
 
 ## Hosting
-- Moving from Firebase Hosting to GitHub Pages (agreed 31 December 2026). Pages source is GitHub Actions;
+- Moved from Firebase Hosting to GitHub Pages on 31 December 2026. Pages source is GitHub Actions;
   pushes to `main` deploy through `.github/workflows/deploy.yml`.
 - Domain records are at Squarespace Domains. For GitHub Pages:
   `@` A 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153; `www` CNAME mikalmorello.github.io.
@@ -11,7 +11,7 @@
   Re-running the failed one leaves two artifacts and fails again.
 
 ## Analytics
-- `public/analytics.js` uses Google Analytics G-SHXJ88W7E8. The old UA-140539916-1 tag already forwarded
+- `public/analytics.js` is the shared template (basics only, no cookies in Europe and the UK). It uses Google Analytics G-SHXJ88W7E8. The old UA-140539916-1 tag already forwarded
   visits there, so that tag was removed to avoid counting twice.
 - The Firebase scripts were removed: they only load on Firebase Hosting and nothing used them.
 
