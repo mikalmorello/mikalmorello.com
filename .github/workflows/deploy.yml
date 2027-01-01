@@ -1,6 +1,7 @@
-# Run by hand until the repo's Pages source is GitHub Actions and the domain points at GitHub.
 name: Deploy to GitHub Pages
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read

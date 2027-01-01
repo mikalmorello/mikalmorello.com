@@ -1,7 +1,7 @@
 // Google Analytics. Does nothing until ID is filled in (for example 'G-ABC123').
 // Set ASK to true where visitors must agree first.
 (function () {
-  var ID = '';
+  var ID = 'G-SHXJ88W7E8';
   var ASK = false;
   if (!ID) return;
   function load() {
