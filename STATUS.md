@@ -15,6 +15,9 @@
   visits there, so that tag was removed to avoid counting twice.
 - The Firebase scripts were removed: they only load on Firebase Hosting and nothing used them.
 
+## Removed
+- `src/assets/backup`, the unused 2019 code of an earlier version of this site, was deleted on 31 December 2026
+  with the owner's OK. Its lockfile caused all 103 Dependabot alerts. To look at it again, use commit 67d6136.
+
 ## Open
-- `src/assets/backup` is an unused copy of the old site. Its lockfile causes all the Dependabot alerts
-  (103 on 31 December 2026). Deleting it needs the owner's OK.
+- Leftovers from the old hosting: issue 16.
